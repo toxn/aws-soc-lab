@@ -294,7 +294,7 @@ documentation ranges so nothing points at a real network.
 | 14:15 | `secops` signs back in with MFA | A human returns |
 | 14:16–14:17 | `GetTrailStatus`, `StartLogging` | Logging is restored |
 
-The last three rows are the most useful. A defender noticed and restored
+The last few rows are the most useful. A defender noticed and restored
 logging six minutes after it stopped. That six minutes is the detection gap,
 and it is the number you would put in a report.
 
