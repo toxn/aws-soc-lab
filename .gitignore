@@ -1,0 +1,17 @@
+# Real CloudTrail exports can contain account IDs, ARNs, IPs, and user names.
+logs/*
+!logs/README.md
+!logs/sample-events.json
+
+# Reports written about real events
+reports/
+
+# Editor and OS noise
+*.swp
+*.swo
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,218 @@
+[
+  {
+    "EventId": "EVT0001",
+    "EventName": "ConsoleLogin",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T13:58:02Z",
+    "EventSource": "signin.amazonaws.com",
+    "Username": "secops",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/secops\", \"accountId\": \"111122223333\", \"userName\": \"secops\"}, \"eventTime\": \"2026-12-10T13:58:02Z\", \"eventSource\": \"signin.amazonaws.com\", \"eventName\": \"ConsoleLogin\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"203.0.113.24\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": {\"ConsoleLogin\": \"Success\"}, \"additionalEventData\": {\"LoginTo\": \"https://console.aws.amazon.com/console/home\", \"MobileVersion\": \"No\", \"MFAUsed\": \"Yes\"}, \"eventID\": \"EVT0001\", \"eventType\": \"AwsConsoleSignIn\", \"recipientAccountId\": \"111122223333\"}"
+  },
+  {
+    "EventId": "EVT0002",
+    "EventName": "GetCallerIdentity",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T13:58:41Z",
+    "EventSource": "sts.amazonaws.com",
+    "Username": "secops",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/secops\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"secops\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T13:58:41Z\", \"eventSource\": \"sts.amazonaws.com\", \"eventName\": \"GetCallerIdentity\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"203.0.113.24\", \"userAgent\": \"aws-cli/2.17.0 Python/3.11.8 Linux/6.1.0 exe/x86_64.ubuntu.22 prompt/off command/sts.get-caller-identity\", \"requestParameters\": null, \"responseElements\": null, \"requestID\": \"REQEVT0002\", \"eventID\": \"EVT0002\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0003",
+    "EventName": "ConsoleLogin",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:02:15Z",
+    "EventSource": "signin.amazonaws.com",
+    "Username": "root",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\"}, \"eventTime\": \"2026-12-10T14:02:15Z\", \"eventSource\": \"signin.amazonaws.com\", \"eventName\": \"ConsoleLogin\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": null, \"additionalEventData\": {\"LoginTo\": \"https://console.aws.amazon.com/console/home\", \"MobileVersion\": \"No\", \"MFAUsed\": \"No\"}, \"eventID\": \"EVT0003\", \"eventType\": \"AwsConsoleSignIn\", \"recipientAccountId\": \"111122223333\", \"errorMessage\": \"Failed authentication\"}"
+  },
+  {
+    "EventId": "EVT0004",
+    "EventName": "ConsoleLogin",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:02:51Z",
+    "EventSource": "signin.amazonaws.com",
+    "Username": "root",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\"}, \"eventTime\": \"2026-12-10T14:02:51Z\", \"eventSource\": \"signin.amazonaws.com\", \"eventName\": \"ConsoleLogin\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": null, \"additionalEventData\": {\"LoginTo\": \"https://console.aws.amazon.com/console/home\", \"MobileVersion\": \"No\", \"MFAUsed\": \"No\"}, \"eventID\": \"EVT0004\", \"eventType\": \"AwsConsoleSignIn\", \"recipientAccountId\": \"111122223333\", \"errorMessage\": \"Failed authentication\"}"
+  },
+  {
+    "EventId": "EVT0005",
+    "EventName": "ConsoleLogin",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:03:30Z",
+    "EventSource": "signin.amazonaws.com",
+    "Username": "root",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\"}, \"eventTime\": \"2026-12-10T14:03:30Z\", \"eventSource\": \"signin.amazonaws.com\", \"eventName\": \"ConsoleLogin\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": {\"ConsoleLogin\": \"Success\"}, \"additionalEventData\": {\"LoginTo\": \"https://console.aws.amazon.com/console/home\", \"MobileVersion\": \"No\", \"MFAUsed\": \"No\"}, \"eventID\": \"EVT0005\", \"eventType\": \"AwsConsoleSignIn\", \"recipientAccountId\": \"111122223333\"}"
+  },
+  {
+    "EventId": "EVT0006",
+    "EventName": "DescribeInstances",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:04:10Z",
+    "EventSource": "ec2.amazonaws.com",
+    "Username": "",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:04:10Z\", \"eventSource\": \"ec2.amazonaws.com\", \"eventName\": \"DescribeInstances\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"instancesSet\": {}, \"filterSet\": {}}, \"responseElements\": null, \"requestID\": \"REQEVT0006\", \"eventID\": \"EVT0006\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0007",
+    "EventName": "DescribeInstances",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:05:31Z",
+    "EventSource": "ec2.amazonaws.com",
+    "Username": "lab-analyst",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/lab-analyst\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"lab-analyst\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:05:31Z\", \"eventSource\": \"ec2.amazonaws.com\", \"eventName\": \"DescribeInstances\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"aws-cli/2.17.0 Python/3.11.8 Linux/6.1.0 exe/x86_64.ubuntu.22 prompt/off command/ec2.describe-instances\", \"requestParameters\": null, \"responseElements\": null, \"requestID\": \"REQEVT0007\", \"eventID\": \"EVT0007\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\", \"errorCode\": \"AccessDenied\", \"errorMessage\": \"User: arn:aws:iam::111122223333:user/lab-analyst is not authorized to perform: ec2:DescribeInstances because no identity-based policy allows the action\"}"
+  },
+  {
+    "EventId": "EVT0008",
+    "EventName": "ListUsers",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:06:22Z",
+    "EventSource": "iam.amazonaws.com",
+    "Username": "lab-analyst",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/lab-analyst\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"lab-analyst\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:06:22Z\", \"eventSource\": \"iam.amazonaws.com\", \"eventName\": \"ListUsers\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": null, \"requestID\": \"REQEVT0008\", \"eventID\": \"EVT0008\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\", \"errorCode\": \"AccessDenied\", \"errorMessage\": \"User: arn:aws:iam::111122223333:user/lab-analyst is not authorized to perform: iam:ListUsers because no identity-based policy allows the action\"}"
+  },
+  {
+    "EventId": "EVT0009",
+    "EventName": "CreateUser",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:08:14Z",
+    "EventSource": "iam.amazonaws.com",
+    "Username": "",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "AWS::IAM::User",
+        "Resource": "arn:aws:iam::111122223333:user/svc-backup"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:08:14Z\", \"eventSource\": \"iam.amazonaws.com\", \"eventName\": \"CreateUser\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"userName\": \"svc-backup\", \"path\": \"/\"}, \"responseElements\": {\"user\": {\"path\": \"/\", \"userName\": \"svc-backup\", \"userId\": \"AIDABACKUPEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/svc-backup\", \"createDate\": \"2026-12-10T14:08:14Z\"}}, \"requestID\": \"REQEVT0009\", \"eventID\": \"EVT0009\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0010",
+    "EventName": "CreateAccessKey",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:08:59Z",
+    "EventSource": "iam.amazonaws.com",
+    "Username": "",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "Access Key",
+        "Resource": "AKIASOCLABEXAMPLE01"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:08:59Z\", \"eventSource\": \"iam.amazonaws.com\", \"eventName\": \"CreateAccessKey\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"userName\": \"svc-backup\"}, \"responseElements\": {\"accessKey\": {\"userName\": \"svc-backup\", \"accessKeyId\": \"AKIASOCLABEXAMPLE01\", \"status\": \"Active\", \"createDate\": \"2026-12-10T14:08:59Z\"}}, \"requestID\": \"REQEVT0010\", \"eventID\": \"EVT0010\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0011",
+    "EventName": "AttachUserPolicy",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:09:31Z",
+    "EventSource": "iam.amazonaws.com",
+    "Username": "",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "AWS::IAM::Policy",
+        "Resource": "arn:aws:iam::aws:policy/AdministratorAccess"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:09:31Z\", \"eventSource\": \"iam.amazonaws.com\", \"eventName\": \"AttachUserPolicy\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"userName\": \"svc-backup\", \"policyArn\": \"arn:aws:iam::aws:policy/AdministratorAccess\"}, \"responseElements\": null, \"requestID\": \"REQEVT0011\", \"eventID\": \"EVT0011\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0012",
+    "EventName": "PutBucketAcl",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:10:18Z",
+    "EventSource": "s3.amazonaws.com",
+    "Username": "",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "AWS::S3::Bucket",
+        "Resource": "arn:aws:s3:::acme-soc-logs-demo"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:10:18Z\", \"eventSource\": \"s3.amazonaws.com\", \"eventName\": \"PutBucketAcl\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"bucketName\": \"acme-soc-logs-demo\", \"x-amz-acl\": \"public-read\"}, \"responseElements\": null, \"requestID\": \"REQEVT0012\", \"eventID\": \"EVT0012\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0013",
+    "EventName": "StopLogging",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:11:40Z",
+    "EventSource": "cloudtrail.amazonaws.com",
+    "Username": "",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "AWS::CloudTrail::Trail",
+        "Resource": "arn:aws:cloudtrail:us-east-1:111122223333:trail/org-trail"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"Root\", \"principalId\": \"111122223333\", \"arn\": \"arn:aws:iam::111122223333:root\", \"accountId\": \"111122223333\", \"accessKeyId\": \"\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T13:59:00Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:11:40Z\", \"eventSource\": \"cloudtrail.amazonaws.com\", \"eventName\": \"StopLogging\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"name\": \"org-trail\"}, \"responseElements\": null, \"requestID\": \"REQEVT0013\", \"eventID\": \"EVT0013\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0014",
+    "EventName": "DescribeInstances",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:14:02Z",
+    "EventSource": "ec2.amazonaws.com",
+    "Username": "svc-backup",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/svc-backup\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"svc-backup\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:14:02Z\", \"eventSource\": \"ec2.amazonaws.com\", \"eventName\": \"DescribeInstances\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"aws-cli/2.17.0 Python/3.11.8 Linux/6.1.0 exe/x86_64.ubuntu.22 prompt/off command/ec2.describe-instances\", \"requestParameters\": {\"instancesSet\": {}, \"filterSet\": {}}, \"responseElements\": null, \"requestID\": \"REQEVT0014\", \"eventID\": \"EVT0014\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0015",
+    "EventName": "GetCallerIdentity",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:14:30Z",
+    "EventSource": "sts.amazonaws.com",
+    "Username": "svc-backup",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/svc-backup\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"svc-backup\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:14:30Z\", \"eventSource\": \"sts.amazonaws.com\", \"eventName\": \"GetCallerIdentity\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.77\", \"userAgent\": \"aws-cli/2.17.0 Python/3.11.8 Linux/6.1.0 exe/x86_64.ubuntu.22 prompt/off command/sts.get-caller-identity\", \"requestParameters\": null, \"responseElements\": null, \"requestID\": \"REQEVT0015\", \"eventID\": \"EVT0015\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0016",
+    "EventName": "ConsoleLogin",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:15:33Z",
+    "EventSource": "signin.amazonaws.com",
+    "Username": "secops",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/secops\", \"accountId\": \"111122223333\", \"userName\": \"secops\"}, \"eventTime\": \"2026-12-10T14:15:33Z\", \"eventSource\": \"signin.amazonaws.com\", \"eventName\": \"ConsoleLogin\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"203.0.113.24\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": null, \"responseElements\": {\"ConsoleLogin\": \"Success\"}, \"additionalEventData\": {\"LoginTo\": \"https://console.aws.amazon.com/console/home\", \"MobileVersion\": \"No\", \"MFAUsed\": \"Yes\"}, \"eventID\": \"EVT0016\", \"eventType\": \"AwsConsoleSignIn\", \"recipientAccountId\": \"111122223333\"}"
+  },
+  {
+    "EventId": "EVT0017",
+    "EventName": "GetTrailStatus",
+    "ReadOnly": "true",
+    "EventTime": "2026-12-10T14:16:02Z",
+    "EventSource": "cloudtrail.amazonaws.com",
+    "Username": "secops",
+    "Resources": [],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/secops\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"secops\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:16:02Z\", \"eventSource\": \"cloudtrail.amazonaws.com\", \"eventName\": \"GetTrailStatus\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"203.0.113.24\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"name\": \"org-trail\"}, \"responseElements\": null, \"requestID\": \"REQEVT0017\", \"eventID\": \"EVT0017\", \"readOnly\": true, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  },
+  {
+    "EventId": "EVT0018",
+    "EventName": "StartLogging",
+    "ReadOnly": "false",
+    "EventTime": "2026-12-10T14:17:20Z",
+    "EventSource": "cloudtrail.amazonaws.com",
+    "Username": "secops",
+    "Resources": [
+      {
+        "AccountId": "111122223333",
+        "Type": "AWS::CloudTrail::Trail",
+        "Resource": "arn:aws:cloudtrail:us-east-1:111122223333:trail/org-trail"
+      }
+    ],
+    "CloudTrailEvent": "{\"eventVersion\": \"1.09\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDASOCLABEXAMPLE01\", \"arn\": \"arn:aws:iam::111122223333:user/secops\", \"accountId\": \"111122223333\", \"accessKeyId\": \"ASIASOCLABEXAMPLE01\", \"userName\": \"secops\", \"sessionContext\": {\"attributes\": {\"creationDate\": \"2026-12-10T14:05:50Z\", \"mfaAuthenticated\": \"false\"}}}, \"eventTime\": \"2026-12-10T14:17:20Z\", \"eventSource\": \"cloudtrail.amazonaws.com\", \"eventName\": \"StartLogging\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"203.0.113.24\", \"userAgent\": \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\", \"requestParameters\": {\"name\": \"org-trail\"}, \"responseElements\": null, \"requestID\": \"REQEVT0018\", \"eventID\": \"EVT0018\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true, \"recipientAccountId\": \"111122223333\", \"eventCategory\": \"Management\"}"
+  }
+]
