@@ -2,9 +2,9 @@
 
 Turn on CloudTrail in your own AWS account, generate a few real events, pull
 the logs out with a browser, and read them with a Python script that has no
-dependencies. No SIEM, no agents, no servers, no subscription.
+dependencies. No SIEM, no agents, no servers, no subscription JUST FREEEEEEEEEEEEEEEEEEEEEEEEE
 
-This is the part of a SOC lab that survives the lab being torn down: the habit
+This is a piece of my SOC lab that survives the lab being torn down: the habit
 of asking "what happened here, and how would I know?" The tools are free. The
 skill is not for sale.
 
